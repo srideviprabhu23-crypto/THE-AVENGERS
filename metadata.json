@@ -1,0 +1,6 @@
+{
+  "name": "Avengers: Endgame — Battle for the Universe",
+  "description": "A 2.5D action brawler featuring 14 playable Avengers, the Black Order, Loki, and Thanos across New York City, the Avengers Compound, and Sanctuary II.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
